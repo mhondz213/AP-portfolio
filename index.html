@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Angel Marie C. Pagsisihan, a Civil Engineer specializing in facade engineering, QA/QC, and project coordination.">
+  <title>Angel Marie C. Pagsisihan | Civil Engineer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved || (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container">
+      <a class="nav-brand" href="#home" aria-label="Go to top">
+        <span class="brand-mark">AP</span>
+        <span class="brand-name">Angel Pagsisihan</span>
+      </a>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#experience">Experience</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#education">Education</a></li>
+        <li><a class="nav-link nav-link--cta" href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Switch to dark mode" aria-pressed="false" title="Toggle dark mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+      </button>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="hero-shape hero-shape--1"></span>
+        <span class="hero-shape hero-shape--2"></span>
+      </div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow">
+            <span class="eyebrow-line"></span>
+            Civil Engineer Portfolio
+          </p>
+          <h1 class="hero-title">
+            <span class="hero-greeting">Hello, I'm</span>
+            Angel Marie C. <span class="text-accent">Pagsisihan</span>
+          </h1>
+          <p class="hero-subtitle">Civil Engineer <span class="dot" aria-hidden="true"></span> Facade &amp; QA/QC Specialist</p>
+          <p class="hero-lead">
+            A highly motivated engineer with hands-on experience in facade inspection, quality assurance,
+            and project coordination&mdash;committed to safe, efficient, and high-quality project delivery.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Get in Touch</a>
+            <a class="btn btn-outline" href="#experience">View My Work</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">4+</span>
+              <span class="stat-label">Years of Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">6</span>
+              <span class="stat-label">Professional Roles</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">3</span>
+              <span class="stat-label">High-Rise Projects Handled</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="profile-card">
+            <div class="profile-avatar" aria-hidden="true">
+              <span class="avatar-initials">AP</span>
+            </div>
+            <p class="profile-name">Angel Marie C. Pagsisihan</p>
+            <p class="profile-role">Civil Engineer</p>
+            <div class="profile-tags">
+              <span class="tag">Facade Engineering</span>
+              <span class="tag">QA/QC</span>
+              <span class="tag">Project Management</span>
+              <span class="tag">Structural Engineering</span>
+            </div>
+            <div class="profile-contact-mini">
+              <a class="mini-link" href="mailto:angelpagsisihan25@gmail.com" aria-label="Email">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
+                <span>angelpagsisihan25@gmail.com</span>
+              </a>
+              <a class="mini-link" href="tel:+639244435660" aria-label="Phone">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>0924-443-5660</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#about" aria-label="Scroll to about section">
+        <span>Scroll</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+      </a>
+    </section>
+
+    <!-- About -->
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line"></span>About Me</p>
+          <h2 class="section-title">Building with precision, <span class="text-accent">delivering with integrity.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text">
+            <p class="lead-text">
+              I am a Civil Engineering graduate majoring in Structural Engineering, with a growing career
+              across facade engineering, quality assurance, and construction project management.
+            </p>
+            <p>
+              A highly motivated engineer seeking to showcase and expand my skillset, I contribute directly
+              to project execution while satisfying the needs of the organization. With a proven ability to
+              prioritize safety while ensuring project efficiency, I bring a detail-oriented and solutions-driven
+              approach to every project I handle.
+            </p>
+            <p>
+              From analyzing facade inspection data and validating structural conditions to supervising on-site
+              installations and managing quality control, I thrive in roles that demand both technical accuracy
+              and strong coordination.
+            </p>
+            <div class="about-highlights">
+              <div class="highlight">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg>
+                </div>
+                <div>
+                  <h3>Safety-First Mindset</h3>
+                  <p>DOLE-accredited COSH training with hands-on safety oversight experience.</p>
+                </div>
+              </div>
+              <div class="highlight">
+                <div class="highlight-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3v18h18"/><path d="m19 9-5 5-4-4-3 3"/></svg>
+                </div>
+                <div>
+                  <h3>Quality-Driven</h3>
+                  <p>Meticulous inspection, validation, and documentation across every project phase.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="about-panel">
+            <div class="info-card">
+              <h3 class="info-card-title">Quick Info</h3>
+              <ul class="info-list">
+                <li class="info-item">
+                  <span class="info-label">Name</span>
+                  <span class="info-value">Angel Marie Calosa Pagsisihan</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-label">Role</span>
+                  <span class="info-value">Civil / Facade Engineer</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-label">Education</span>
+                  <span class="info-value">BS Civil Engineering (Structural)</span>
+                </li>
+                <li class="info-item">
+                  <span class="info-label">Email</span>
+                  <span class="info-value"><a href="mailto:angelpagsisihan25@gmail.com">angelpagsisihan25@gmail.com</a></span>
+                </li>
+                <li class="info-item">
+                  <span class="info-label">Phone</span>
+                  <span class="info-value"><a href="tel:+639244435660">0924-443-5660</a></span>
+                </li>
+                <li class="info-item">
+                  <span class="info-label">Location</span>
+                  <span class="info-value">Philippines</span>
+                </li>
+              </ul>
+              <a class="btn btn-primary btn-block" href="#contact">Let's Work Together</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span>Work Experience</p>
+            <h2 class="section-title">Professional <span class="text-accent">experience.</span></h2>
+          </div>
+          <p class="section-note">A track record across facade engineering, construction, quality, and safety.</p>
+        </div>
+
+        <div class="timeline">
+          <!-- Role 1 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">April 2026 &ndash; Present</p>
+                  <h3 class="timeline-role">Facade Engineer</h3>
+                  <p class="timeline-company">INSPEKT AI</p>
+                </div>
+                <span class="badge badge-current">Current</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Analyzes facade inspection data from platforms to identify, classify, and interpret structural and material conditions.</li>
+                <li>Validates and refines classifications from junior facade engineers and AI-detected defects based on engineering assessment and established inspection standards.</li>
+                <li>Collaborates with internal teams to enhance defect detection accuracy, annotation guidelines, and facade repair typologies.</li>
+                <li>Interprets visual, 3D, and thermal imagery to detect issues such as moisture ingress, thermal bridging, and crack depths.</li>
+                <li>Prepares comprehensive facade engineering reports highlighting structural integrity, deterioration patterns, and recommended maintenance actions.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 2 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">July 2025 &ndash; April 2026</p>
+                  <h3 class="timeline-role">Project-in-Charge</h3>
+                  <p class="timeline-company">MFT International Corporation</p>
+                </div>
+              </div>
+              <ul class="timeline-list">
+                <li>Prepared site measurements and site markings, and submitted quantity of carcass for fabrication based on site data.</li>
+                <li>Prepared and formulated progress billing; managed project management Excel sheets and cost/material estimations.</li>
+                <li>Monitored and controlled inventory for installation materials, retouching, and consumables.</li>
+                <li>Coordinated with General Contractors and Construction Management; supervised daily installation and quality progress on site.</li>
+                <li>Handled 3 high-rise condominium projects simultaneously.</li>
+                <li>Estimated direct costs (materials, labor, fabrication, assembly, finishing) and indirect costs (overheads, maintenance, admin, insurance, permits).</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 3 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">January 2025 &ndash; April 2026</p>
+                  <h3 class="timeline-role">QA/QC Engineer</h3>
+                  <p class="timeline-company">MFT International Corporation</p>
+                </div>
+              </div>
+              <ul class="timeline-list">
+                <li>Conducted on-site inspections upon delivery to confirm furniture items were intact and free from transit damage.</li>
+                <li>Verified delivered items against approved plans, layouts, and material specifications.</li>
+                <li>Verified proper alignment, fitting, and functionality of installed furniture.</li>
+                <li>Inspected areas for water leakage or moisture ingress and checked installed materials for visible swelling.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 4 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">June 2024 &ndash; January 2025</p>
+                  <h3 class="timeline-role">Cadet Engineer (QA/QC)</h3>
+                  <p class="timeline-company">Monocrete Construction Philippines, Inc.</p>
+                </div>
+              </div>
+              <ul class="timeline-list">
+                <li>Conducted overall site surveillance and identified defects in poured concrete.</li>
+                <li>Detected and punctured embedded pipes before concrete pouring.</li>
+                <li>Suggested rectification methods for specific defects.</li>
+                <li>Prepared and validated rebar cutting lists and CBQ.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 5 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+              <span class="timeline-line"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">May 2023 &ndash; June 2024</p>
+                  <h3 class="timeline-role">Computer Visual Annotator</h3>
+                  <p class="timeline-company">Yngen Datacom Corp.</p>
+                </div>
+              </div>
+              <ul class="timeline-list">
+                <li>Identified and labeled MEPF and construction materials on ongoing projects.</li>
+                <li>Reviewed, validated, and refined annotations to prevent downstream model errors.</li>
+                <li>Determined and identified locations based on approved designs in BIM models.</li>
+                <li>Labeled and categorized thermal images for possible water and moisture ingress and identified defects on actual images.</li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Role 6 -->
+          <article class="timeline-item">
+            <div class="timeline-marker" aria-hidden="true">
+              <span class="timeline-dot"></span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-top">
+                <div>
+                  <p class="timeline-date">October 2022 &ndash; May 2023</p>
+                  <h3 class="timeline-role">Safety Engineer</h3>
+                  <p class="timeline-company">International Elevator and Equipment, Inc.</p>
+                </div>
+              </div>
+              <ul class="timeline-list">
+                <li>Prepared presentations for submission to the executive committee.</li>
+                <li>Formulated and suggested programs and activities to improve safety in office and site environments.</li>
+                <li>Provided guidance and oversight to ensure compliance with DOLE regulations.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Certificates -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Skills &amp; Certifications</p>
+          <h2 class="section-title">Capabilities that <span class="text-accent">deliver results.</span></h2>
+        </div>
+
+        <div class="skills-layout">
+          <div class="skills-group">
+            <h3 class="group-title">Core Skills</h3>
+            <div class="skills-grid">
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+                </div>
+                <h4>QA/QC &amp; Inspection</h4>
+                <p>Site inspections, defect detection, material verification, and quality documentation.</p>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+                </div>
+                <h4>Project Management</h4>
+                <p>Coordination, scheduling, progress billing, and multi-project supervision.</p>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg>
+                </div>
+                <h4>Cost &amp; Estimation</h4>
+                <p>Material takeoffs, direct/indirect cost estimation, and budget tracking.</p>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l7 4v5c0 5-3 7.5-7 9-4-1.5-7-4-7-9V6l7-4z"/><path d="m9 12 2 2 4-5"/></svg>
+                </div>
+                <h4>Safety &amp; Compliance</h4>
+                <p>DOLE compliance, site safety programs, and risk-aware project execution.</p>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                </div>
+                <h4>Detail-Oriented Analysis</h4>
+                <p>Careful review of structural conditions, drawings, and inspection data.</p>
+              </div>
+              <div class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                </div>
+                <h4>Communication &amp; Coordination</h4>
+                <p>Effective collaboration with contractors, teams, and stakeholders.</p>
+              </div>
+            </div>
+
+            <div class="skill-tags-wrap">
+              <p class="tags-label">Also proficient in</p>
+              <div class="skill-tags">
+                <span class="pill">Filing &amp; Records Management</span>
+                <span class="pill">Interpersonal Skills</span>
+                <span class="pill">Multitasking</span>
+                <span class="pill">Problem Solving</span>
+                <span class="pill">BIM/Annotation Review</span>
+                <span class="pill">Thermal Image Interpretation</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="certs-group">
+            <h3 class="group-title">Certifications &amp; Seminars</h3>
+            <div class="cert-list">
+              <div class="cert-card">
+                <div class="cert-badge" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div>
+                  <h4>DOLE-Accredited COSH</h4>
+                  <p>40-hour Training in Construction Occupational Safety and Health</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <div class="cert-badge" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div>
+                  <h4>HoRenSo: Leadership and Influence</h4>
+                  <p>Leadership and workplace communication seminar</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <div class="cert-badge" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div>
+                  <h4>HIRAC</h4>
+                  <p>Hazard Identification, Risk Assessment and Control</p>
+                </div>
+              </div>
+              <div class="cert-card">
+                <div class="cert-badge" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                </div>
+                <div>
+                  <h4>Basic Fire Safety Awareness</h4>
+                  <p>Fire prevention and workplace safety awareness</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Education -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow"><span class="eyebrow-line"></span>Education</p>
+          <h2 class="section-title">Academic <span class="text-accent">foundation.</span></h2>
+        </div>
+
+        <div class="education-card">
+          <div class="edu-icon" aria-hidden="true">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c0 0 2 2 6 2s6-2 6-2v-5"/></svg>
+          </div>
+          <div class="edu-body">
+            <p class="edu-date">Graduated October 2022</p>
+            <h3 class="edu-degree">Bachelor of Science in Civil Engineering</h3>
+            <p class="edu-major">Major in Structural Engineering</p>
+            <p class="edu-school">Rizal Technological University</p>
+          </div>
+          <div class="edu-note">
+            <p>Built a strong foundation in structural analysis, construction principles, and engineering problem-solving.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-dark" id="contact">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-intro">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-line"></span>Contact</p>
+            <h2 class="section-title">Let's build something <span class="text-accent-light">solid together.</span></h2>
+            <p class="contact-lead">
+              I'm open to opportunities where I can contribute my skills in facade engineering, QA/QC, and project
+              coordination. Feel free to reach out&mdash;I'd be glad to connect.
+            </p>
+            <p class="contact-note">References are available upon request.</p>
+          </div>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:angelpagsisihan25@gmail.com">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" fill="none" stroke="none"/><path d="M4 6h16v12H4z"/><path d="m22 6-10 7L2 6"/></svg>
+              </div>
+              <div>
+                <p class="contact-card-label">Email</p>
+                <p class="contact-card-value">angelpagsisihan25@gmail.com</p>
+              </div>
+            </a>
+            <a class="contact-card" href="tel:+639244435660">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.15 12.81 19.79 19.79 0 0 1 1.08 4.16 2 2 0 0 1 3.06 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <p class="contact-card-label">Phone</p>
+                <p class="contact-card-value">0924-443-5660</p>
+              </div>
+            </a>
+            <div class="contact-card">
+              <div class="contact-card-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 12-9 12S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <p class="contact-card-label">Location</p>
+                <p class="contact-card-value">Philippines</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-mark brand-mark--sm">AP</span>
+        <div>
+          <p class="footer-name">Angel Marie C. Pagsisihan</p>
+          <p class="footer-role">Civil Engineer &bull; Facade &amp; QA/QC Specialist</p>
+        </div>
+      </div>
+      <div class="footer-meta">
+        <p>&copy; <span id="footer-year"></span> Angel Marie C. Pagsisihan. All rights reserved.</p>
+      </div>
+      <a class="back-to-top" href="#home" aria-label="Back to top">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
